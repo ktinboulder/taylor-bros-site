@@ -24,13 +24,16 @@
 
 :root {
   color-scheme: light;
-  --paper: #fbf8ef;
-  --ink: #172c25;
-  --muted: #42554c;
-  --gold: #f2c876;
-  --sage: #e4eadf;
-  --sand: #f2e8da;
-  --rule: #172c253a;
+  --paper: #faf9f5;
+  --ink: #17243a;
+  --muted: #48566a;
+  --colorado-blue: #001970;
+  --colorado-gold: #ffd100;
+  --colorado-red: #c3002f;
+  --blue-tint: #e8edf7;
+  --gold-tint: #f7eed8;
+  --light-text: #e7edf8;
+  --rule: #17243a3a;
   --wrap: 76rem;
   --gutter: clamp(1.25rem, 5vw, 4.5rem);
   --serif: "Instrument Serif", Georgia, serif;
@@ -150,15 +153,15 @@ a:focus-visible {
 }
 
 .button-outline { border-color: var(--ink); }
-.button-outline:hover, .button-dark { background: var(--ink); color: var(--paper); }
-.button-dark:hover { background: #314b40; }
-.button-gold { background: var(--gold); color: var(--ink); }
-.button-gold:hover { background: #ffe1a5; }
+.button-outline:hover, .button-dark { background: var(--colorado-blue); color: var(--paper); }
+.button-dark:hover { background: #233783; }
+.button-gold { background: var(--colorado-gold); color: var(--ink); }
+.button-gold:hover { background: #ffe064; }
 .hero .button:focus-visible { outline-color: var(--paper); }
 .contact .button:focus-visible { outline-color: var(--ink); }
 
 .hero {
-  background: var(--ink);
+  background: var(--colorado-blue);
   color: var(--paper);
 }
 
@@ -182,12 +185,12 @@ a:focus-visible {
   letter-spacing: -.025em;
 }
 
-.hero h1 em { color: var(--gold); }
+.hero h1 em { color: var(--colorado-gold); }
 
 .hero p {
   max-width: 28rem;
   margin: 1.65rem 0 1.75rem;
-  color: #e3e9df;
+  color: var(--light-text);
   font-size: clamp(1.06rem, 1.6vw, 1.23rem);
   line-height: 1.55;
 }
@@ -197,7 +200,7 @@ a:focus-visible {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 52% 54%;
+  object-position: 52% 40%;
 }
 
 .section { padding-block: clamp(3.8rem, 8vw, 7.4rem); }
@@ -210,7 +213,7 @@ a:focus-visible {
 
 .section-label {
   margin-bottom: .75rem;
-  color: var(--muted);
+  color: var(--colorado-red);
   font-size: .875rem;
   font-weight: 700;
   letter-spacing: .045em;
@@ -234,8 +237,8 @@ a:focus-visible {
 }
 
 .audience { padding: clamp(1.5rem, 3.8vw, 3.3rem); }
-.audience-business { background: var(--sand); }
-.audience-government { background: var(--sage); }
+.audience-business { background: var(--gold-tint); }
+.audience-government { background: var(--blue-tint); }
 .audience h3 { font-size: clamp(2.6rem, 4.4vw, 4rem); }
 .audience > p { margin-block: .65rem 1.4rem; font-size: 1.08rem; }
 
@@ -261,7 +264,7 @@ a:focus-visible {
 
 .approach-title p {
   margin-top: 1rem;
-  color: #dce6db;
+  color: var(--light-text);
 }
 
 .steps {
@@ -277,11 +280,11 @@ a:focus-visible {
 
 .steps h3 {
   margin-bottom: .38rem;
-  color: var(--gold);
+  color: var(--colorado-gold);
   font-size: clamp(1.95rem, 3vw, 2.5rem);
 }
 
-.steps p { color: #e3e9df; }
+.steps p { color: var(--light-text); }
 
 .example {
   border-top: 1px solid var(--rule);
@@ -291,7 +294,7 @@ a:focus-visible {
 .example:last-child { border-bottom: 1px solid var(--rule); }
 .example .section-label { margin-bottom: .45rem; }
 .example h3 { margin-bottom: .5rem; font-size: clamp(2rem, 3vw, 2.65rem); }
-.example p { max-width: 35rem; color: var(--muted); }
+.example p:last-child { max-width: 35rem; color: var(--muted); }
 
 .about { border-top: 1px solid var(--rule); }
 .about-copy p + p { margin-top: 1rem; }
@@ -305,7 +308,7 @@ a:focus-visible {
 
 .about .text-link { margin-top: 1.1rem; }
 
-.contact-band { background: var(--gold); }
+.contact-band { background: var(--gold-tint); }
 
 .contact {
   align-items: center;
