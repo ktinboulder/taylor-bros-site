@@ -106,18 +106,14 @@ a:focus-visible {
   font-size: 2rem;
   line-height: 1;
   text-decoration: none;
+  white-space: nowrap;
 }
 
-.monogram {
-  display: grid;
-  place-items: center;
-  width: 2.3rem;
-  aspect-ratio: 1;
-  border: 1px solid currentColor;
-  border-radius: 50%;
-  font-size: 1.28rem;
-  letter-spacing: -.085em;
-  padding-right: .1em;
+.wordmark-mark {
+  display: block;
+  flex: none;
+  width: 4.5rem;
+  height: auto;
 }
 
 .site-header nav {
@@ -429,20 +425,21 @@ a:focus-visible {
 @media (max-width: 53rem) {
   .hero h1 { font-size: clamp(3.6rem, 8.7vw, 5.5rem); }
   .audience-heading { flex-direction: column; align-items: flex-start; gap: .45rem; }
-}
 
-@media (max-width: 43rem) {
   .header-inner {
     display: grid;
-    grid-template-columns: 1fr auto;
-    gap: .65rem 1rem;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: .65rem .5rem;
     padding-block: .75rem .45rem;
   }
 
   .site-header nav { grid-row: 2; grid-column: 1 / -1; flex-wrap: wrap; gap: 0 clamp(.4rem, 2vw, 1.5rem); }
-  .site-header .button { padding-inline: .85rem; }
-  .wordmark { font-size: 1.75rem; }
-  .monogram { width: 2rem; font-size: 1.1rem; }
+  .site-header .button { justify-self: end; max-width: 100%; padding-inline: .7rem; }
+  .wordmark { gap: .45rem; font-size: clamp(1.5rem, 6vw, 1.75rem); }
+  .wordmark-mark { width: clamp(3.125rem, 12vw, 3.4375rem); }
+}
+
+@media (max-width: 43rem) {
   .hero-inner, .community, .audiences, .approach, .examples, .about, .contact { grid-template-columns: minmax(0, 1fr); }
   .hero-inner { gap: 1.3rem; padding-block: 2.85rem 1.5rem; }
   .community, .examples { gap: 1.25rem; }
